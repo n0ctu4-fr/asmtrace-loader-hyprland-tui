@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ASMTRACE — Terminal Loader</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style>
+    /* Pills */
+    .pill {
+      font-size: 9px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.03);
+      color: rgba(154,164,175,.65);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+      font-weight: 500;
+    }
+    .pill-on {
+      font-size: 9px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(121,192,255,.22);
+      background: rgba(121,192,255,.08);
+      color: rgba(121,192,255,.85);
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-weight: 500;
+    }
+    .pill-ok {
+      font-size: 9px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(63,185,80,.22);
+      background: rgba(63,185,80,.08);
+      color: rgba(63,185,80,.85);
+      white-space: nowrap;
+      flex-shrink: 0;
+      font-weight: 500;
+    }
+    /* Dots */
+    .dot-red, .dot-yellow, .dot-green {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+    .dot-red:active, .dot-yellow:active, .dot-green:active {
+      transform: scale(0.9);
+    }
+    .dot-red { background: #ff5f56; }
+    .dot-yellow { background: #ffbd2e; }
+    .dot-green { background: #27c93f; }
+    
+    /* Chips */
+    .chip-red, .chip-blue, .chip-green {
+      font-size: 10px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid;
+      transition: all 0.2s ease;
+    }
+    .chip-red {
+      border-color: rgba(248,81,73,.30);
+      background: rgba(248,81,73,.08);
+      color: rgba(248,81,73,.95);
+    }
+    .chip-blue {
+      border-color: rgba(121,192,255,.28);
+      background: rgba(121,192,255,.09);
+      color: rgba(121,192,255,.95);
+    }
+    .chip-green {
+      border-color: rgba(63,185,80,.28);
+      background: rgba(63,185,80,.09);
+      color: rgba(63,185,80,.95);
+    }
+
+    /* Safe area insets */
+    .pt-safe { padding-top: max(1.25rem, env(safe-area-inset-top)); }
+    .pb-safe { padding-bottom: max(1.25rem, env(safe-area-inset-bottom)); }
+    .pl-safe { padding-left: max(1.25rem, env(safe-area-inset-left)); }
+    .pr-safe { padding-right: max(1.25rem, env(safe-area-inset-right)); }
+
+    /* Scrollbar hide */
+    .scrollbar-none::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-none {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

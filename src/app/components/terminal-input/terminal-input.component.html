@@ -1,0 +1,22 @@
+<div class="flex gap-2.5 items-start px-4 py-3.5 border-t flex-shrink-0 min-h-[48px]"
+     style="border-color: rgba(255,255,255,.06); background: rgba(0, 0, 0, 0.2); backdrop-filter: blur(10px);"
+     (click)="onContainerClick()">
+  <label class="whitespace-nowrap text-terminal-accent select-none leading-[1.5] pt-0.5 flex-shrink-0 text-[0.75rem] font-medium"
+         for="cmd-input">
+    lost-georgian&#64;asmtrace:~$
+  </label>
+  <input #inputElement
+         id="cmd-input"
+         type="text"
+         [(ngModel)]="command"
+         (keydown)="onKeyDown($event)"
+         [disabled]="disabled"
+         class="flex-1 min-w-0 font-mono text-[0.75rem] bg-transparent border-none outline-none text-terminal-fg leading-[1.5] disabled:opacity-50"
+         style="caret-color: rgba(121, 192, 255, 0.95);"
+         placeholder='try: "sudo asmtrace --owl" or "help"'
+         autocomplete="off"
+         autocapitalize="off"
+         autocorrect="off"
+         spellcheck="false"
+         aria-label="Terminal command input" />
+</div>

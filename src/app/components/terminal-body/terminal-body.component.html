@@ -1,0 +1,6 @@
+<div #scrollContainer class="scroll-container">
+  <div *ngFor="let line of lines; trackBy: trackByIndex">
+    <app-owl-banner *ngIf="isOwlBanner(line)" />
+    <div *ngIf="!isOwlBanner(line)" [ngClass]="getLineClass(line.className)">{{ line.text }}</div>
+  </div>
+</div>

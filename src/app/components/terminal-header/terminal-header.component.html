@@ -1,0 +1,17 @@
+<div class="flex items-center justify-between px-4 py-2.5 border-b select-none flex-shrink-0"
+     style="border-color: rgba(255,255,255,.06); background: linear-gradient(to bottom, rgba(255,255,255,.04), rgba(255,255,255,.01));">
+  <div class="flex gap-2 items-center">
+    <span class="dot-red" role="button" aria-label="Close" tabindex="0"></span>
+    <span class="dot-yellow" role="button" aria-label="Minimize" tabindex="0"></span>
+    <span class="dot-green" role="button" aria-label="Maximize" tabindex="0"></span>
+  </div>
+  <div class="flex-1 flex items-center justify-center gap-2.5 text-[0.6875rem] tracking-[1.2px] uppercase text-terminal-muted/70">
+    <strong class="text-terminal-accent/95 font-semibold">asmtrace</strong> 
+    <span class="text-terminal-muted/60">/</span> 
+    <span class="text-terminal-muted/80">terminal loader</span>
+  </div>
+  <div class="text-[0.6875rem] text-terminal-dim/60 min-w-[72px] text-right tabular-nums" 
+       aria-live="off">
+    {{ currentTime$ | async }}
+  </div>
+</div>
